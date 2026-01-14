@@ -1,0 +1,23 @@
+# Clasp configuration (contains scriptId - project-specific)
+.clasp.json
+
+# Clasp authentication
+.clasprc.json
+
+# Node modules (if using any Node.js tooling)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
